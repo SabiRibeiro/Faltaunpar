@@ -203,3 +203,20 @@ a { color: inherit; text-decoration: none; }
   .titulo { font-size: 32px; }
   .caja-grande { border-radius: 32px; padding: 36px 20px; }
 }
+
+.btn-lg.btn-lima,
+.btn-lg.btn-dark {
+  width: 240px;
+  padding: 12px 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.5;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.btn-lg.btn-dark {
+  background-color: #000000;
+  color: #FFFFFF;
+}
